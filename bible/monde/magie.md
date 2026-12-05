@@ -38,6 +38,9 @@ Pierre vivante, solide de la pensée : la mémoire.
 - Dans la dystopie de Vivebraise, chacun doit porter une **trompe de vivepierre**, en souvenir de
   Semekhet, le fondateur (voir [Wanjil](../personnages/wanjil.md)).
 
+- Le doigt que [Semekhet](../personnages/semekhet.md) envoie à travers la brume avant sa pétrification devient pierre. Il conserve des souvenirs antérieurs à la séparation, que [Grregory](../personnages/grregory.md) perçoit sans en connaître la source. Il ne transmet pas les pensées de Semekhet à distance.
+- Devenu statue, Semekhet reste conscient. Au contact, il peut **partager ses pensées présentes et ses souvenirs** avec les personnes sensibles à la vivepierre.
+
 ### Vivebrume
 Brume vivante, gaz de la pensée : les rêves.
 - La vivebrume **consume les rêves** de ceux qui y entrent.
@@ -59,6 +62,9 @@ les [vivardoises](../factions/vivardoises.md), les esclaves des mines) n'est pas
 Vivencre. Les esclaves portent le nom de la pierre qu'ils extraient : il le sera dans un roman ultérieur.
 
 ### La Relique
+
+_Ancienne version de la saga, à réexaminer. La pétrification de Semekhet et la fondation de la Ville des Brumes ont désormais lieu dans Vivencre ; le sort ultérieur de la relique reste à préciser._
+
 Dans Vivebrume, [Eleanore](../personnages/eleanore.md) et [Semekhet](../personnages/semekhet.md)
 **fusionnent concrètement** en une relique mythique, qui fonde la nation utopique. Leur conscience
 y demeure : dans Vivebraise, ils assistent, désabusés, à la dystopie qu'est devenu leur rêve.

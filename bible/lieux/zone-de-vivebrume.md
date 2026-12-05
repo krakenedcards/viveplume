@@ -14,8 +14,9 @@ La vivebrume y **consume les rêves** de ceux qui y entrent.
 ## Histoire
 - C'est là que le peuple des [Passebrume](../factions/passebrume.md) disparaît quand il a
   accompli sa vie (Vivencre).
-- La fuite de [Semekhet](../personnages/semekhet.md) s'y arrête (Vivepierre).
-- Les deux mondes s'y rencontrent et une nation nouvelle s'y bâtit (Vivebrume).
+- La fuite de [Semekhet](../personnages/semekhet.md) s'y arrête. Il envoie un doigt à travers la brume avant de devenir pierre.
+- Dans Vivencre, [Eleanore](../personnages/eleanore.md) y retrouve Semekhet et les deux groupes y fondent la Ville des Brumes.
+- Vivebrume racontera la ville devenue dystopique au fil du temps.
 
 ## Habitants et factions
 _À compléter._
