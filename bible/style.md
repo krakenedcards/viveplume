@@ -9,7 +9,7 @@
 
 | Roman | Narration |
 |-------|-----------|
-| Vivencre | Passé, 3ᵉ personne, centré sur Eleanore. **Le narrateur est en fait le livre**, qui raconte son histoire comme s'il s'en souvenait. À la fin, on passe au point de vue d'Eleanore. |
+| Vivencre | Première partie du point de vue d'Eleanore. À partir de la deuxième, extraits réguliers du roman de Grregory à la première personne de Semekhet. Le rôle narratif du livre d'Eleanore reste à préciser. |
 | Vivepierre | 1ʳᵉ personne (Semekhet). Faire ressentir le **décalage** entre ce que voit Semekhet et la réalité. |
-| Vivebrume | Alterne trois points de vue : le livre, Semekhet et Eleanore. |
+| Vivebrume | Voix à redéfinir pour la nouvelle histoire de la Ville des Brumes devenue dystopique. |
 | Vivebraise | Chapitres courts, écriture vive. |
