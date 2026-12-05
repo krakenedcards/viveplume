@@ -15,7 +15,7 @@ Vivepage humaine et muette, qui parle avec sa viveplume.
 Eleanore porte les cheveux auburn courts et bouclés. Elle a des taches de rousseur et porte une veste de page bleu nuit.
 
 ## Caractère et motivations
-_À compléter._
+Elle croque les passants de Blackwell au crayon pour son plaisir, avec un goût pour les détails qui dégonflent la prétention. Elle supporte mal qu'on exige d'elle une réponse avant qu'elle ait pu finir de la dessiner.
 
 ## Histoire
 - Humaine, **muette de naissance**.
@@ -52,4 +52,4 @@ _À compléter._
 - [[eitrom]] : un de ses membres manque de la tuer (Vivebrume).
 
 ## Apparitions
-- Vivencre : personnage principal.
+- Vivencre : personnage principal. [Chapitre 1, « Le jour du livre »](../../romans/vivencre/chapitres/01-le-jour-du-livre.md) : marché de Blackwell, tribut hebdomadaire et première mission autour d'un étal que les Greyhall veulent acquérir.
