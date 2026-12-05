@@ -18,6 +18,7 @@ Encre vivante, liquide de la pensée : le raisonnement.
   tient. Elle permet de communiquer sans parler.
 - Un **livre de vivardoise** peut être lié par la vivencre à une personne (voir [vivepage](../factions/vivepages.md)) :
   il raisonne pour elle, à la manière d'un agent personnel, et se nourrit en échange de sa mémoire.
+- Eleanore porte toujours son livre de vivardoise sur elle. Les dessins qu’elle y trace finissent par s’effacer.
 - Le livre a **sa volonté propre**, mais il doit se comporter comme un livre sans volonté et subit
   d'autres contraintes imposées par les [vivemestres](../factions/vivemestres.md). Il peut être un
   allié comme un antagoniste.

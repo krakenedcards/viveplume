@@ -23,6 +23,7 @@ Elle croque les passants de Blackwell au crayon pour son plaisir, avec un goût 
   [maison Greyhall](../factions/maison-greyhall.md), groupe mafieux en expansion : liée par la
   vivencre à un livre, elle lui abandonne sa mémoire une fois par semaine et s'en sert en
   échange comme agent personnel.
+- Elle porte toujours son livre de vivardoise sur elle. Les dessins qu’elle y trace finissent par s’effacer.
 - Elle communique grâce à sa **viveplume**, qui dessine ses pensées.
 - Son histoire l'amène à côtoyer les [Passebrume](../factions/passebrume.md).
 - Elle subit des **pertes de mémoire** qui ne viennent pas du pacte : [Mestre Tobias Blot](tobias-blot.md),

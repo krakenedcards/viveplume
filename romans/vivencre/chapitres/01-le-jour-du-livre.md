@@ -12,7 +12,7 @@ Pour dessiner un homme important, Eleanore commençait par ses chaussures. Plus 
 
 Celui qu’elle croquait ce matin-là venait de mettre un pied dans le panier d’une marchande d’oignons. Il retira sa botte, examina la marchande et poursuivit sa route avec l’air de lui avoir pardonné. Eleanore ajouta un oignon au bout de son éperon. Ce dernier détail n’était pas tout à fait exact. Il améliorait beaucoup la ressemblance.
 
-Elle referma son carnet. À Blackwell, le marché appartenait encore aux marchands à cette heure-ci. Plus tard viendraient les intendants des grandes maisons, avec leurs listes et leurs domestiques pour tenir les paniers. Eleanore avait le temps d’acheter son pain avant d’aller rejoindre ceux de Greyhall.
+Elle referma son carnet et retint du coude le livre de vivardoise qu’elle portait en bandoulière. Dans la foule, un coin de pierre à hauteur de hanche faisait vite des ennemis. À Blackwell, le marché appartenait encore aux marchands à cette heure-ci. Plus tard viendraient les intendants des grandes maisons, avec leurs listes et leurs domestiques pour tenir les paniers. Eleanore avait le temps d’acheter son pain avant d’aller rejoindre ceux de Greyhall.
 
 La boulangère avait déjà sorti une miche quand Eleanore posa un carré de papier sur le comptoir. Elle rangea son crayon et prit sa viveplume. La vivencre se rassembla à la pointe. À peine celle-ci eut-elle touché le papier que la croûte qu’Eleanore avait en tête se dessina, fendue sur le dessus.
 
@@ -46,9 +46,9 @@ C’était le jour du livre.
 
 Avant de s’asseoir, Eleanore nota l’endroit où l’intendant lui avait demandé de laisser les clefs, puis l’heure à laquelle Lord Alfred la voulait dans son cabinet. Il lui restait la place d’une ligne. Elle aurait pu y mettre le panier, ou la tête du vieil homme quand il avait planté ses dents dans le pain. Elle tourna la page sans rien ajouter.
 
-Le livre de vivardoise l’attendait sur la table. À côté de son carnet, avec ses coins de pierre et ses pages sombres, il avait l’air d’un objet qu’on aurait posé là pour empêcher le reste de s’envoler. C’était pourtant à lui que la vivencre la liait, et pour qu’il raisonne avec elle, il fallait une fois par semaine lui céder sa mémoire.
+Elle fit glisser le livre sur ses genoux sans passer la courroie par-dessus sa tête. Au coin d’une page, il restait deux rayons et un bout de jante. Eleanore avait pourtant dessiné là une charrette entière. Tôt ou tard, ses dessins disparaissaient des pages du livre. Dans le carnet, en revanche, l’homme avait toujours son oignon à l’éperon.
 
-Elle l’ouvrit.
+Elle tourna la page. C’était à ce livre que la vivencre la liait. Pour qu’il raisonne avec elle, il fallait une fois par semaine lui céder sa mémoire.
 
 Quand elle se releva, sa manche avait gardé le pli du bord de la table. Elle relut les deux notes dans le carnet, remit les clefs là où elles devaient être et chercha de quoi manger. Une moitié de miche. Deux papiers.
 
